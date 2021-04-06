@@ -18,7 +18,7 @@ April 28th: Binning assessment. This step should take roughly 2 hours and will b
 
 April 28th: Annotation. The metagenomes will be annotated. This will be done through Prokka and should take roughly an hour.
 
-April 29th: RNA Mapping. This step will map the RNAs using BWA. This step should take 4-6 hours.
+April 29th: Mapping. This step will map the data using BWA. This step should take 4-6 hours.
 
 May 4th: Phylogenetic placement of bins. This will be done with the software Phylophlan and should take around 6 hours.
 
