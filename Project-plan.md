@@ -24,6 +24,6 @@ May 4th: Phylogenetic placement of bins. This will be done with the software Phy
 
 May 17th: Expression analysis. This step will perform a comparison of expression between the bins. This will be done in R through the package DESeq2.  
   
-The data that will be used for this project will be metagenomic data of bacterioplankton; specifically the 16S rRNA sequences. The data was gathered from samples near the bottom of the ocean, at sites ranging from 8 to 30 meters deep, at the oxygen minimum.  
+The data that will be used for this project will be metagenomic data of bacterioplankton; specifically DNA and the 16S rRNA sequences. The data was gathered from samples near the bottom of the ocean, at sites ranging from 8 to 30 meters deep, at the oxygen minimum.  
   
 The data will be organised in different folders - the raw data will be in one folder, untouched, and data currently being worked with will be in another folder. Results from analyses will be in one folder and metadata, stored as spreadsheets, will be in one folder. Big data files will be compressed, as the storage space is limited, and data will be deleted when it no longer serves a purpose. Code will be stored in this GitHub repository.
