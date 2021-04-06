@@ -22,7 +22,7 @@ April 29th: RNA Mapping. This step will map the RNAs using BWA. This step should
 
 May 4th: Phylogenetic placement of bins. This will be done with the software Phylophlan and should take around 6 hours.
 
-May 17th: Expression analysis. This step will perform a comparison of expression between the bins. This will be done in R through the package DESeq2.  
+May 17th: Expression analysis. This step will perform a analysis of expression between the bins. This will be done in R through the package DESeq2.  
   
 The data that will be used for this project will be metagenomic data of bacterioplankton; specifically DNA and the 16S rRNA sequences. The data was gathered from samples near the bottom of the ocean, at sites ranging from 8 to 30 meters deep, at the oxygen minimum.  
   
