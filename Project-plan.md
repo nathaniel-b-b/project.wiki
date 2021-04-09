@@ -8,7 +8,7 @@ April 6th: Make this project plan. It's important to plan out each step so the p
   
 April 14th: Reads quality control. This will be done with FastQC and take less than half an hour.  
 
-April 14th: Trimming. This should be done with Trimmomatic and take less than an hour, as most reads should already have been trimmed. After this step, quality control will once again be performed.
+April 14th: Trimming. This should be done with Trimmomatic and take less than an hour, as the DNA should already have been trimmed. After this step, quality control will once again be performed.
   
 April 15th: Assembly. This step will perform a metagenome assembly through the program Megahit. This step should take roughly 6 hours.
 
