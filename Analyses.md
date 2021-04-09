@@ -2,20 +2,20 @@ This page contains links to analyses and assessments of the analyses performed i
 
 Reads quality control: [Reads quality control](Reads-quality-control)
 
-Trimming.
+Trimming: [Trimming](Trimming)
 
-Assembly.
+Assembly: [Assembly](Assembly)
 
-Assembly assessment.
+Assembly assessment: [Assembly assessment](Assembly-assessment)
 
-Binning.
+Binning: [Binning](Binning)
 
-Binning assessment.
+Binning assessment: [Binning assessment](Binning-assessment)
 
-Annotation.
+Annotation: [Annotation](Annotation)
 
-Mapping.
+Mapping: [Mapping](Mapping)
 
-Phylogenetic placement of bins.
+Phylogenetic placement of bins: [Bins](Phylogenetic-placement-of-bins)
 
-Expression analysis: 
+Expression analysis: [Expression analysis](Expression-analysis)
