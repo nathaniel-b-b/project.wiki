@@ -1,0 +1,1 @@
+Trimmed using Trimmomatic. Trimming was done because the RNA sequences still had Illumina adapters. After trimming, another quality check was performed.
