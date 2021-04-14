@@ -1,0 +1,1 @@
+Made on April 9th. Analysis performed to see that the reads are of good enough quality. While the quality of the DNA reads looked good, the RNA reads were not up to a high enough standard.
