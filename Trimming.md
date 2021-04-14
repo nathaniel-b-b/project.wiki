@@ -1,1 +1,1 @@
-Performed on April 14th. Trimmed using Trimmomatic. Trimming was done because the RNA sequences still had Illumina adapters. After trimming, another quality check was performed.
+Performed on April 14th. Trimmed using Trimmomatic. Trimming was done because the RNA sequences still had Illumina adapters and bad quality reads. After trimming, another quality check was performed.
