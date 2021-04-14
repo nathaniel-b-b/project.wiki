@@ -3,3 +3,5 @@ This is the daily log! Here, I will describe what I have done each work day of t
 April 6th: Created the project plan.
 
 April 9th: Created links to raw data. Made wiki pages. Made reads quality control.
+
+April 14th: Trimmed the RNA reads. Did quality check on said reads.
