@@ -9,3 +9,5 @@ April 14th: Trimmed the RNA reads. Did quality check on said reads. Started batc
 April 15th: Made quality checks of assemblies.
 
 April 20th: Analysed quality checks of assemblies.
+
+April 23rd: Binned the assemblies.
