@@ -1,0 +1,1 @@
+Performed on April 23rd through MetaBat. Settings excluded a depth analysis, due to the extra work required to create a depth file. Settings included the --unbinned command, so that contigs not placed in any bin could be seen after the analysis.
