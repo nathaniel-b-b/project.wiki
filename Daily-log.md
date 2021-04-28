@@ -11,3 +11,5 @@ April 15th: Made quality checks of assemblies.
 April 20th: Analysed quality checks of assemblies.
 
 April 23rd: Binned the assemblies.
+
+April 28th: Performed binning assessment. Cleaned bins. Performed annotation.
