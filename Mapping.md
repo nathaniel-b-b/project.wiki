@@ -1,0 +1,1 @@
+Performed on April 29th using BWA. The trimmed RNA reads were indexed and then mapped.
