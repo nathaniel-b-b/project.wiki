@@ -15,3 +15,5 @@ April 23rd: Binned the assemblies.
 April 28th: Performed binning assessment. Cleaned bins. Performed annotation.
 
 April 29th: Performed mapping of RNA.
+
+May 3rd: Performed new annotation.
