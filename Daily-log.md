@@ -17,3 +17,5 @@ April 28th: Performed binning assessment. Cleaned bins. Performed annotation.
 April 29th: Performed mapping of RNA.
 
 May 3rd: Performed new annotation.
+
+May 4th: Started work on phylogenetic placement analysis.
