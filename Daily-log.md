@@ -23,3 +23,5 @@ May 4th: Started work on phylogenetic placement analysis.
 May 11th: Performed phylogenetic placement analysis.
 
 May 17th: Performed phylogenetic placement analysis again.
+
+May 23rd: Large GitHub updates.
