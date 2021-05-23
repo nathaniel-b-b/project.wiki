@@ -1,0 +1,1 @@
+Made on April 14th. This step assemblied the DNA reads using the program Megahit, as it is designed specifically for large metagenomic reads. The assemblies were later [evaluated](Assembly-assessment) based on their quality.
