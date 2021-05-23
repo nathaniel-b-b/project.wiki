@@ -16,6 +16,4 @@ Annotation: [Annotation](Annotation)
 
 Mapping: [Mapping](Mapping)
 
-Phylogenetic placement of bins: [Bins](Phylogenetic-placement-of-bins)
-
-Expression analysis: [Expression analysis](Expression-analysis)
+Phylogenetic placement of bins: [Phylogenetic placement](Phylogenetic-placement-of-bins)
