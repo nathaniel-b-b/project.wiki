@@ -1,1 +1,3 @@
-Here I discuss my results!
+Here I discuss my results, and the biological implications one can draw from them!
+
+My results are quite poor. I realised too late that I made a mistake much earlier, with the mapping, which led to me not getting any results for the expression levels of bins. That is obviously a very interesting thing to discuss, but while we cannot discuss that part here, there are other interesting results to discuss.
