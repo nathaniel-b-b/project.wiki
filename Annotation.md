@@ -1,1 +1,1 @@
-Performed on April 28th and May 3rd. Original annotation had an error in its script and only performed the annotation on the first bin listed. The second attempt at annotation successfully annotated the DNA in all bins.
+Performed on April 28th and May 3rd using Prokka. Original annotation had an error in its script and only performed the annotation on the first bin listed. The second attempt at annotation successfully annotated the DNA in all bins.
